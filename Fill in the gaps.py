@@ -2,10 +2,10 @@ import random
 
 print("Fill the gaps to make a story")
 
-name = str(input("Enter a random name: "))
-age = int(input("Enter a random number: "))
-colour = str(input("Pick a random primary colour: ")).lower()
-colour1 = str(input("Pick another random primary colour: ")).lower()
+name = str(input(" Enter a random name: "))
+age = int(input(" Enter a random number: "))
+colour = str(input(" Pick a random primary colour: ")).lower()
+colour1 = str(input(" Pick another random primary colour: ")).lower()
 
 story_1 = f"Hello my name is {name}, I am {age} years old and I have {colour.lower()} hair and {colour1.lower()} teeth."
 
